@@ -1,0 +1,5 @@
+better,than,diff,ci_lo,ci_hi,share_of_resamples_better
+linear_mean+motion,linear_middle,0.077,0.045,0.115,0.996
+linear_mean+motion,linear_mean,0.073,0.049,0.101,0.999
+fusion_DINOv2_motion_+_CLIP_(C=10),linear_mean+motion,0.032,0.001,0.189,0.978
+linear_mean+motion,temporal_ConvNet,0.017,-0.168,0.078,0.639

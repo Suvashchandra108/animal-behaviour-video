@@ -1,0 +1,15 @@
+[project]
+name = "animal-behaviour-video"
+version = "0.1.0"
+description = "Recognising giraffe behaviour from drone video: does motion matter, and do results hold on new videos?"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]

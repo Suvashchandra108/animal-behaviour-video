@@ -1,0 +1,11 @@
+protocol,model,macro_f1,bal_acc,per_class_f1,n,ci95,train_seconds,n_frames
+new videos,linear: middle,0.4324159997437469,0.44260459734979063,"{'Browse': 0.439, 'Head Up': 0.599, 'Run': 0.056, 'Walk': 0.637}",1646,"[0.328, 0.534]",1.340181827545166,
+new videos,linear: mean,0.43616758389768184,0.44464540034335454,"{'Browse': 0.444, 'Head Up': 0.613, 'Run': 0.023, 'Walk': 0.665}",1646,"[0.34, 0.546]",1.7532157897949219,
+new videos,linear: mean+motion,0.5096418301663879,0.5179827016681896,"{'Browse': 0.479, 'Head Up': 0.693, 'Run': 0.082, 'Walk': 0.784}",1646,"[0.406, 0.601]",5.591001272201538,
+new videos,temporal ConvNet,0.4925029300437025,0.5031396369245009,"{'Browse': 0.537, 'Head Up': 0.66, 'Run': 0.044, 'Walk': 0.728}",1646,"[0.403, 0.625]",20.199697017669678,
+new videos,linear: CLIP (frame average),0.4541786916599597,0.4551434147728043,"{'Browse': 0.308, 'Head Up': 0.65, 'Run': 0.167, 'Walk': 0.692}",1646,"[0.363, 0.498]",,
+new videos,fusion: DINOv2 motion + CLIP (C=10),0.5419447655007121,0.5463440650734103,"{'Browse': 0.512, 'Head Up': 0.716, 'Run': 0.111, 'Walk': 0.829}",1646,"[0.451, 0.643]",,
+new videos,tried: mean+motion + smoothing over 5 windows,0.4979462242636713,0.5072243547757322,"{'Browse': 0.47, 'Head Up': 0.699, 'Run': 0.031, 'Walk': 0.791}",1646,"[0.412, 0.635]",,
+new videos,tried: mean+motion + per-video centring,0.4930800453927013,0.4894363119050019,"{'Browse': 0.507, 'Head Up': 0.687, 'Run': 0.127, 'Walk': 0.652}",1646,"[0.388, 0.549]",,
+new videos,zero-shot CLIP: class names,0.21832957729439065,0.34276406390755565,"{'Browse': 0.413, 'Head Up': 0.0, 'Run': 0.0, 'Walk': 0.46}",1646,"[0.153, 0.287]",,
+new videos,zero-shot CLIP: behaviour descriptions,0.20762855486990264,0.286686379734583,"{'Browse': 0.238, 'Head Up': 0.042, 'Run': 0.0, 'Walk': 0.551}",1646,"[0.155, 0.341]",,

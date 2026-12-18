@@ -1,0 +1,18 @@
+{
+ "windows_train": 5019,
+ "windows_test": 1646,
+ "videos_train": 60,
+ "videos_test": 20,
+ "class_counts_train": {
+  "Browse": 947,
+  "Head Up": 2411,
+  "Run": 56,
+  "Walk": 1605
+ },
+ "class_counts_test": {
+  "Browse": 323,
+  "Head Up": 686,
+  "Run": 39,
+  "Walk": 598
+ }
+}

@@ -1,0 +1,21 @@
+seed,split,model,macro_f1,bal_acc
+0,split by video,linear: middle,0.5116088302447156,0.5132370294161623
+0,split by video,linear: mean+motion,0.5907593473826369,0.5951457490297185
+0,split at random (leaky),linear: middle,0.6528011638352037,0.8112184422971391
+0,split at random (leaky),linear: mean+motion,0.75039924859838,0.8874168578152908
+1,split by video,linear: middle,0.5152701641826031,0.530721084750143
+1,split by video,linear: mean+motion,0.6379346928327652,0.6475294385849989
+1,split at random (leaky),linear: middle,0.6620850361926838,0.7664658454591505
+1,split at random (leaky),linear: mean+motion,0.7693646016383366,0.8616651793326537
+2,split by video,linear: middle,0.5021061586796075,0.7265301902398676
+2,split by video,linear: mean+motion,0.5939949195415248,0.5723672981737498
+2,split at random (leaky),linear: middle,0.6628995806443163,0.8425645789318026
+2,split at random (leaky),linear: mean+motion,0.7487688381026134,0.9004858363984054
+3,split by video,linear: middle,0.4723513228795279,0.49938803851206315
+3,split by video,linear: mean+motion,0.5786099689887828,0.6272954955831866
+3,split at random (leaky),linear: middle,0.6384548428560675,0.7956702078808106
+3,split at random (leaky),linear: mean+motion,0.7421476758462677,0.8843152096835916
+4,split by video,linear: middle,0.5298713712006611,0.5132909207731924
+4,split by video,linear: mean+motion,0.5826125729470364,0.568247339803773
+4,split at random (leaky),linear: middle,0.6324805276982575,0.7944251450041317
+4,split at random (leaky),linear: mean+motion,0.7213543902810006,0.8707636024382257
